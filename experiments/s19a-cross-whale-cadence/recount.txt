@@ -1,0 +1,5 @@
+CHECK PASS (0 mismatches)
+SHA-256 S19A verified: 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856
+SHA-256 DominicaCodas verified: 53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45
+Canonical dates: 14 | Qualifying dates: 14 | Transitions: 1355
+Primary LODO MSE0=0.128910, MSE1=0.121876, Delta=+0.007034 (+5.456%)

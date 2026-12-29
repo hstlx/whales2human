@@ -1,0 +1,15 @@
+VERDICT: NOT_SUPPORTED
+Qualifying dates: 14 | Total transitions: 1355
+Equal-date LODO MSE0: 0.128910 -> MSE1: 0.121876
+Delta_MSE: +0.007034 (+5.456%)
+Positive dates: 13/14 (92.9%)
+Equal-date mean partial r(x_other, y | x_own): +0.209251
+Pooled OLS slopes: beta_own=+0.123852, beta_other=+0.204895
+G4 sign-flip p: 0.000488
+C1 within-bout perm (N=2000): p_delta=0.012994, p_r=0.019490, null_mean=+0.003198, null_p95=+0.005794
+C2 future placebo (dates=14, n=1214): causal_delta=+0.003733 (+3.432%) vs future_delta=+0.007647 (+7.030%)
+G1 focal-listener (dates=13, n=517): delta=+0.004692 (+4.666%), pos=11/13
+G2 non-overlapping (dates=13, n=774): delta=+0.005211 (+3.341%), pos=11/13
+G3 drop largest-n (2015-03-02): delta=+0.007716 | drop largest-gain (2014-04-16): delta=+0.006123
+Gates: gate1_effect_and_breadth=True, gate2_within_bout_perm=False, gate3_causal_beats_future=False, gate4_focal_and_nonoverlap=True, gate5_lodo_and_signflip=True
+Power calibration (rel_MSE>=1% & p_sign<0.05): beta=0.05:94.5%(189/200), beta=0.10:95.5%(191/200), beta=0.15:100.0%(200/200), beta=0.20:100.0%(200/200), beta=0.30:100.0%(200/200)
