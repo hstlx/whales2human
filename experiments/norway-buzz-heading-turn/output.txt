@@ -1,0 +1,35 @@
+=== NORWAY COMPANION BUZZ/CLICK -> HEADING TURN (T-3847 FOLLOW-UP) ===
+Primary panel: 5071 pair-minutes across 5 days / 13 directed pairs (A_buzz=1050, A_rc=3064)
+Distant control: 2117 pair-minutes across 3 groups / 8 directed pairs (A_buzz=634, A_rc=1396)
+Own-buzz positive control (sanity check): LODO mean_dMSE=+18.0154 (4/5 days pos), mean within_beta=+14.34 deg
+
+--- ARM: A_buzz | VERDICT: FAILED_OR_NULL ---
+  Primary LODO mean_dMSE: -0.2942 (1/5 days pos), mean within_beta: +0.627 deg
+    2005-07-18: n=2570, cue=462, MSE0=479.114, MSE1=480.073, dMSE=-0.9595, within_beta=-0.013 +/- 1.106 deg
+    2017-07-01: n=1068, cue=107, MSE0=536.525, MSE1=536.574, dMSE=-0.0493, within_beta=+1.994 +/- 2.317 deg
+    2019-08-29: n= 739, cue=204, MSE0=662.768, MSE1=662.884, dMSE=-0.1165, within_beta=+1.206 +/- 2.211 deg
+    2019-09-12: n= 442, cue=158, MSE0=809.208, MSE1=809.202, dMSE=+0.0058, within_beta=-1.867 +/- 2.921 deg
+    2019-09-16: n= 252, cue=119, MSE0=1126.288, MSE1=1126.640, dMSE=-0.3516, within_beta=+1.816 +/- 5.107 deg
+  Circular shift (500 draws, seed 20261229): p_one_sided=0.4092 (null mean=-0.4820, p95=+0.7158)
+  Future-cue placebo (+2 min): mean_dMSE=-0.3622 (0/5 days pos), mean within_beta=+0.628 deg
+  usable=='yes' 3-day subset:  mean_dMSE=-0.4577 (1/3 days pos)
+  Drop dominant 2005-07-18:    mean_dMSE=+0.9574 (4/4 days pos)
+  Distant control (23-59 km):  mean_dMSE=-2.6582 (1/3 groups pos), mean within_beta=-1.880 deg
+  Proximate sw19_241b->241a:   n=739, cue=204, within_beta=+1.206 +/- 2.211 deg, shift p=0.2794
+  Gates: {'G1_lodo_and_4of5': False, 'G2_shift_p05': False, 'G3_beats_future': True, 'G4_subsets_and_ctrl': False}
+
+--- ARM: A_rc_active | VERDICT: FAILED_OR_NULL ---
+  Primary LODO mean_dMSE: -0.4748 (2/5 days pos), mean within_beta: -4.101 deg
+    2005-07-18: n=2570, cue=1418, MSE0=479.114, MSE1=478.999, dMSE=+0.1147, within_beta=+0.439 +/- 0.853 deg
+    2017-07-01: n=1068, cue=685, MSE0=536.525, MSE1=536.914, dMSE=-0.3892, within_beta=+2.718 +/- 1.497 deg
+    2019-08-29: n= 739, cue=488, MSE0=662.768, MSE1=662.910, dMSE=-0.1422, within_beta=+0.288 +/- 2.160 deg
+    2019-09-12: n= 442, cue=289, MSE0=809.208, MSE1=809.187, dMSE=+0.0205, within_beta=-6.085 +/- 3.234 deg
+    2019-09-16: n= 252, cue=184, MSE0=1126.288, MSE1=1128.266, dMSE=-1.9777, within_beta=-17.865 +/- 8.724 deg
+  Circular shift (500 draws, seed 20261229): p_one_sided=0.8024 (null mean=+0.0095, p95=+1.3825)
+  Future-cue placebo (+2 min): mean_dMSE=-0.2773 (1/5 days pos), mean within_beta=-1.928 deg
+  usable=='yes' 3-day subset:  mean_dMSE=-0.2942 (2/3 days pos)
+  Drop dominant 2005-07-18:    mean_dMSE=-2.1132 (1/4 days pos)
+  Distant control (23-59 km):  mean_dMSE=-0.0592 (2/3 groups pos), mean within_beta=-0.087 deg
+  Proximate sw19_241b->241a:   n=739, cue=488, within_beta=+0.288 +/- 2.160 deg, shift p=0.4291
+  Gates: {'G1_lodo_and_4of5': False, 'G2_shift_p05': False, 'G3_beats_future': False, 'G4_subsets_and_ctrl': False}
+

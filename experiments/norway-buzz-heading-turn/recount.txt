@@ -1,0 +1,1 @@
+INDEPENDENT CHECK PASS: 50 scalar comparisons verified, max_abs_diff = 1.205e-11
